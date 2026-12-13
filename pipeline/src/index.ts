@@ -27,9 +27,11 @@ import { mallDelSurSource } from './sources/mall-del-sur'
 import { plazaNorteSource } from './sources/plaza-norte'
 import { running4PeruSource } from './sources/running4peru'
 import { vamosEventosSource } from './sources/vamos-eventos'
+import { realPlazaSource } from './sources/real-plaza'
+import { agendaPucpSource } from './sources/agenda-pucp'
 
 const ALL_SOURCES: SourceAdapter[] = [gobpeAgendaSource, ipdAcademiaSource, sanIsidroSource, barrancoSource, mirafloresSource, ...municipalSources, eventbriteSource, lumSource,
-  granTeatroNacionalSource, entradaLibreSource, mallDelSurSource, plazaNorteSource, running4PeruSource, vamosEventosSource]
+  granTeatroNacionalSource, entradaLibreSource, mallDelSurSource, plazaNorteSource, running4PeruSource, vamosEventosSource, realPlazaSource, agendaPucpSource]
 
 // Fuentes con caída permanente conocida: sus errores se reportan como
 // "degradada" sin fallar el workflow (evita avisos diarios repetidos).
